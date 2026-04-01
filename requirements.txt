@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+sqlalchemy
+python-multipart
+pytesseract
+pillow
+python-dotenv
+llama-index
+llama-index-vector-stores-faiss
+faiss-cpu
+pydantic
+llama-index-llms-google-genai
+llama-index-embeddings-google-genai
+google-genai
